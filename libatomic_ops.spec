@@ -18,7 +18,7 @@
 
 Summary:	Multiplatform atomic memory operation library
 Name:		libatomic_ops
-Version:	7.10.0
+Version:	7.10.2
 Release:	1
 License:	GPLv2
 Group:		System/Libraries
